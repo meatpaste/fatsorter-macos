@@ -1,5 +1,7 @@
 # FAT Drive Sorter for macOS
 
+Great for sorting music files into logical order on music players such as 'C5 lossless player' https://amzn.to/4qT7JzT
+
 A user-friendly command-line wrapper around `fatsort` that helps you sort files on FAT and exFAT drives with an interactive interface and progress indication.
 
 ## What It Does
